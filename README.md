@@ -6,7 +6,7 @@
 - 측정 주: **2026-52주** (2026-12-20 에디션, 방법론 v7.2, AI 서비스 6곳)
 - 출처: **GenRank.com** — [정신건강의학과 및 심리상담 2026-52주 순위](https://www.genrank.com/ko-kr/c/services-health-mental)
 - 고지: **AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다.** 이 화면은 의료 조언·방법 묘사가 아니며 진단·진료를 대신하지 않습니다.
-- 상태: **로컬 정적 빌드 완료 · 공개 배포 전** · API 키 없이 공개 페이지에서 확인한 2026-52주 사실만 스냅샷에 담았다(미확인 값은 `TBD_BY_API`).
+- 상태: **공개 배포 완료** — https://ss08089787-netizen.github.io/before-hospital/ (GitHub Pages · 공개 저장소 https://github.com/ss08089787-netizen/before-hospital) · API 키 없이 공개 페이지에서 확인한 2026-52주 사실만 스냅샷에 담았다(미확인 값은 `TBD_BY_API`).
 
 ---
 
@@ -54,7 +54,7 @@ python3 -m http.server 8099 -d public
 # 4) 배포용 (GitHub Pages 등): 실제 주소를 넣어 다시 생성
 SITE_BASE_URL=https://<user>.github.io/<repo> python3 build.py
 #   → canonical · og:url · og:image · sitemap.xml 이 실제 주소로 채워진다.
-#   (지금 빌드의 기본값은 https://genrank-before-hospital.example 플레이스홀더)
+#   (기본값은 https://genrank-before-hospital.example 플레이스홀더 · 공개 빌드는 위 라이브 주소로 생성됨)
 
 # 5) (API 키가 생기면) 스냅샷 교체
 GENRANK_API_KEY=grk_… python3 tools/fetch_snapshot.py --dry-run   # 확인
@@ -158,7 +158,7 @@ app/
 - **d5c3** 실측 → 아래 §5.
 
 ### 검색 노출 (d6)
-- **d6c1** 정적 HTML(첫 HTML에 본문) · `robots.txt` Allow + Sitemap · noindex 없음. **공개 배포는 아직** — `SITE_BASE_URL` 넣고 `build.py` → 저장소 공개 + Pages.
+- **d6c1** 정적 HTML(첫 HTML에 본문) · `robots.txt` Allow + Sitemap · noindex 없음. **공개 배포 완료** — https://ss08089787-netizen.github.io/before-hospital/ (sitemap 32 URL 전부 200 OK).
 - **d6c2** 32쪽 모두 `<title>` · `<meta name="description">` · `og:title/description/url/image(1200×630 PNG)` · `twitter:card` · `canonical` (build.py `head()`, `build_og_images()`).
 - **d6c3** 주소: `/` · `/c/services-health-mental/` · `/q/…/` ×8 · `/e/…/` ×16 · `/r/…/` ×2 · `/r/` · `/call/…/` ×3 + `sitemap.xml` 32 URL.
 
