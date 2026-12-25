@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ss08089787-netizen.github.io/before-hospital/sitemap.xml

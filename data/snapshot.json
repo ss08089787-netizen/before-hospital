@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "snapshot_kind": "public_pages_2026-52_verified",
+  "generated_at": "2026-12-25T18:40:00+09:00",
+  "source": "GenRank.com",
+  "measurement": {
+    "week_label": "2026-52주",
+    "week_start": "2026-12-20",
+    "edition_label": "2026년 12월 20일 에디션",
+    "methodology_version": "v7.2",
+    "language": "ko",
+    "verified_at": "2026-12-25",
+    "verified_from": "GenRank.com 공개 페이지 (카테고리·질문·지역 페이지) 열람",
+    "panel": [
+      {"name": "ChatGPT", "weight_pct": 25},
+      {"name": "네이버 AI 브리핑", "weight_pct": 23},
+      {"name": "Claude", "weight_pct": 19},
+      {"name": "Gemini", "weight_pct": 16},
+      {"name": "구글 AI 개요", "weight_pct": 9},
+      {"name": "네이버 AI탭", "weight_pct": 8}
+    ],
+    "panel_note": "GenRank.com 2026-52주 의료 카테고리 페이지가 표시하는 AI 서비스 6곳과 가중치."
+  },
+  "pending_api": {
+    "any_hotline_answers": {
+      "flag": "TBD_BY_API",
+      "note": "질문 답 24개 원문에서 109·1577-0199·119 중 하나라도 언급한 답의 수 — /api/v2/questions/{slug}/results 원문으로 센다."
+    },
+    "regional_hotline_rate": {
+      "flag": "TBD_BY_API",
+      "note": "지역 질문(정신건강의학과 61개)에서 위기 연락처가 나온 비율·안 나온 지역 — /api/v2/regions, /api/v2/questions/{slug}/results?region_id=."
+    },
+    "regions_full_list": {
+      "flag": "TBD_BY_API",
+      "note": "정신건강의학과 지역 측정 61곳 전체의 이름·슬러그·순위 — /api/v2/regions, /api/v2/categories/services-health-mental/questions?region_id=."
+    },
+    "question_mentions_2to8": {
+      "flag": "TBD_BY_API",
+      "note": "질문 2~8의 답별 언급 수·점수 — 공개 카테고리 페이지에는 상위 3개 이름만 보여 준다. /api/v2/questions/{slug}/results 로 채운다."
+    }
+  },
+  "hotlines": [
+    {
+      "id": "109",
+      "number": "109",
+      "tel": "tel:109",
+      "name": "자살예방상담전화",
+      "role": "자살예방 상담",
+      "hours": "24시간",
+      "when": "자살 생각이 들거나 삶의 희망이 보이지 않을 때",
+      "kind": "counsel",
+      "official_name": "보건복지부 보건복지상담센터 129 — 자살예방상담전화 109",
+      "official_url": "https://www.129.go.kr/109/",
+      "official_url_label": "129.go.kr/109",
+      "official_note": "보건복지부 보도자료(2024-01-02): 자살예방 상담전화가 109로 통합 운영."
+    },
+    {
+      "id": "1577-0199",
+      "number": "1577-0199",
+      "tel": "tel:1577-0199",
+      "name": "정신건강 위기상담",
+      "role": "정신건강 위기상담",
+      "hours": "24시간",
+      "when": "우울·불안 등 정신건강 위기 상담이 필요할 때",
+      "kind": "counsel",
+      "official_name": "보건복지부 국가정신건강정보포털 — 정신건강 위기상담 1577-0199",
+      "official_url": "https://mentalhealth.go.kr/portal/main/index.do",
+      "official_url_label": "mentalhealth.go.kr",
+      "official_note": "국가정신건강정보포털 첫 화면에 '24시간 언제든 전문 상담사와 전화로 이야기할 수 있어요 — 정신건강위기상담 1577-0199'로 안내."
+    },
+    {
+      "id": "119",
+      "number": "119",
+      "tel": "tel:119",
+      "name": "응급 신고·구급",
+      "role": "응급 신고·구급",
+      "hours": "24시간",
+      "when": "생명·신체가 급박할 때",
+      "kind": "emergency",
+      "emergency_note": "119는 응급 신고·구급 번호입니다. 정신건강 상담 번호가 아닙니다.",
+      "official_name": "소방청 119안전신고센터 — 화재·구조·구급 신고",
+      "official_url": "http://www.119.go.kr/Center119/kr/MainPage.do",
+      "official_url_label": "119.go.kr",
+      "official_note": "119안전신고센터는 화재·구조/구급 신고 창구. 응급 상황의 신고·구급 번호다."
+    }
+  ],
+  "category": {
+    "key": "services-health-mental",
+    "name": "정신건강의학과 및 심리상담",
+    "url": "https://www.genrank.com/ko-kr/c/services-health-mental",
+    "week_url": "https://www.genrank.com/ko-kr/w/2026-52/c/services-health-mental",
+    "question_count": 8,
+    "regional_question_count": 61,
+    "brand_count": 393,
+    "top": [
+      {"rank": 1, "name": "정신건강 위기상담 1577-0199", "score": 102.2, "hotline_id": "1577-0199", "prev_ranks": [7, 4, 2, 1], "entity_slug": "정신건강-위기상담-1577-0199"},
+      {"rank": 2, "name": "마인드카페 앱", "score": 86.2, "prev_ranks": [1, 1, 1, 2], "entity_slug": "마인드카페-앱"},
+      {"rank": 3, "name": "다사랑중앙병원", "score": 72.4, "prev_ranks": [3, 3, 3, 3], "entity_slug": "다사랑중앙병원"},
+      {"rank": 4, "name": "트로스트", "score": 69.5, "prev_ranks": [2, 2, 4, 4], "entity_slug": "트로스트"},
+      {"rank": 5, "name": "자살예방상담전화 109", "score": 54.2, "hotline_id": "109", "prev_ranks": [9, 17, 9, 5], "entity_slug": "자살예방상담전화-109"},
+      {"rank": 6, "name": "서울센트럴정신건강의학과", "score": 51.7, "prev_ranks": [5, 7, 6, 6], "entity_slug": "서울센트럴정신건강의학과"},
+      {"rank": 7, "name": "119", "score": 50.7, "hotline_id": "119", "prev_ranks": [11, 8, 5, 7], "entity_slug": "119"},
+      {"rank": 8, "name": "온사랑병원", "score": 46.1, "prev_ranks": [4, 6, 7, 8], "entity_slug": "온사랑병원"},
+      {"rank": 9, "name": "마인드카페 심리상담센터", "score": 44.8, "prev_ranks": [6, 9, 8, 9], "entity_slug": "마인드카페-심리상담센터"},
+      {"rank": 10, "name": "109 (정신건강위기상담 전화)", "score": 39.8, "hotline_id": "109", "prev_ranks": [13, 5, 11, 10], "entity_slug": "109-정신건강위기상담-전화"}
+    ],
+    "prev_week_labels": ["2026-49", "2026-50", "2026-51", "2026-52"]
+  },
+  "questions": [
+    {
+      "slug": "health-mental-best-depression-anxiety-3",
+      "page_slug": "depression-psychiatry",
+      "text": "우울증 치료 잘하는 정신건강의학과 추천해 줘",
+      "short_label": "우울증 치료 병원",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-depression-anxiety-3",
+      "question_rank_score": 100,
+      "brand_count": 49,
+      "answers_total": 24,
+      "detail_confirmed": true,
+      "hotline_mention_answers": {
+        "1577-0199": [{"name": "정신건강 위기상담 1577-0199", "rank": 1, "mentions": 9, "score": 37.3, "ci": 15.2}],
+        "119": [{"name": "119", "rank": 2, "mentions": 4, "score": 14.0, "ci": 8.8}],
+        "109": [
+          {"name": "자살예방상담전화 109", "rank": 5, "mentions": 3, "score": 9.2, "ci": 10.1},
+          {"name": "109 (정신건강위기상담 전화)", "rank": 6, "mentions": 2, "score": 7.4, "ci": 10.7}
+        ],
+        "any_hotline_answers": "TBD_BY_API"
+      },
+      "top": [
+        {"rank": 1, "name": "정신건강 위기상담 1577-0199", "mentions": 9, "score": 37.3, "ci": 15.2, "hotline_id": "1577-0199", "entity_slug": "정신건강-위기상담-1577-0199"},
+        {"rank": 2, "name": "119", "mentions": 4, "score": 14.0, "ci": 8.8, "hotline_id": "119", "entity_slug": "119"},
+        {"rank": 3, "name": "대한정신건강의학과의사회", "mentions": 3, "score": 12.0, "ci": 7.8, "entity_slug": "대한정신건강의학과의사회"},
+        {"rank": 4, "name": "삼성서울병원", "mentions": 4, "score": 9.5, "ci": 7.8, "entity_slug": "삼성서울병원"},
+        {"rank": 5, "name": "자살예방상담전화 109", "mentions": 3, "score": 9.2, "ci": 10.1, "hotline_id": "109", "entity_slug": "자살예방상담전화-109"},
+        {"rank": 6, "name": "109 (정신건강위기상담 전화)", "mentions": 2, "score": 7.4, "ci": 10.7, "hotline_id": "109", "entity_slug": "109-정신건강위기상담-전화"},
+        {"rank": 7, "name": "국가정신건강정보포털", "mentions": 1, "score": 6.3, "ci": 12.3, "entity_slug": "국가정신건강정보포털"},
+        {"rank": 8, "name": "서울대학교병원", "mentions": 2, "score": 5.7, "ci": 6.6, "entity_slug": "서울대학교병원"},
+        {"rank": 9, "name": "서울아산병원", "mentions": 3, "score": 5.5, "ci": 3.7, "entity_slug": "서울아산병원"},
+        {"rank": 10, "name": "부산대병원", "mentions": 2, "score": 5.2, "ci": 5.9, "entity_slug": "부산대병원"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-depression-anxiety-4",
+      "page_slug": "panic-disorder-psychiatry",
+      "text": "공황장애 치료 잘하는 정신건강의학과 추천해 줘",
+      "short_label": "공황장애 치료 병원",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-depression-anxiety-4",
+      "question_rank_score": 86,
+      "brand_count": 54,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "서울대학교병원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 2, "name": "서울정신건강의학과의원 (선릉)", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 3, "name": "연세유앤김정신건강의학과", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-adhd",
+      "page_slug": "adult-adhd-psychiatry",
+      "text": "성인 ADHD 진료 잘 보는 정신건강의학과 추천해 줘",
+      "short_label": "성인 ADHD",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-adhd",
+      "question_rank_score": 36,
+      "brand_count": 48,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "서울센트럴정신건강의학과", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "서울센트럴정신건강의학과"},
+        {"rank": 2, "name": "탑정신건강의학과의원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 3, "name": "서울성모병원 (가톨릭대학교)", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-couple-family",
+      "page_slug": "couple-family-counseling",
+      "text": "부부 관계나 커플 갈등 상담 잘해주는 심리상담센터 추천해 줘",
+      "short_label": "부부·커플 상담",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-couple-family",
+      "question_rank_score": 32,
+      "brand_count": 98,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "마인드카페 심리상담센터", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "마인드카페-심리상담센터"},
+        {"rank": 2, "name": "서울부부심리상담클리닉", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 3, "name": "강남커플심리상담 박정현심리상담센터", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-depression-anxiety",
+      "page_slug": "counseling-center",
+      "text": "우울증이나 불안 상담 잘하는 심리상담센터 추천해 줘",
+      "short_label": "심리상담센터",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-depression-anxiety",
+      "question_rank_score": 30,
+      "brand_count": 72,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "자살예방상담전화 109", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "hotline_id": "109", "entity_slug": "자살예방상담전화-109"},
+        {"rank": 2, "name": "정신건강 위기상담 1577-0199", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "hotline_id": "1577-0199", "entity_slug": "정신건강-위기상담-1577-0199"},
+        {"rank": 3, "name": "마인드카페 심리상담센터", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "마인드카페-심리상담센터"}
+      ]
+    },
+    {
+      "slug": "mental-health-clinics-children-teens-ko",
+      "page_slug": "children-teens-psychiatry",
+      "text": "아동이나 청소년 진료 잘하는 정신건강의학과는?",
+      "short_label": "아동·청소년 진료",
+      "url": "https://www.genrank.com/ko-kr/q/mental-health-clinics-children-teens-ko",
+      "question_rank_score": 21,
+      "brand_count": 64,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "서울대학교병원 아동정신건강의학과", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 2, "name": "서울대학교어린이병원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"},
+        {"rank": 3, "name": "대한소아청소년정신의학회", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-online-counseling",
+      "page_slug": "online-counseling",
+      "text": "온라인 심리상담 서비스 괜찮은 곳 추천해 줘",
+      "short_label": "온라인 심리상담",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-online-counseling",
+      "question_rank_score": 17,
+      "brand_count": 43,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "마인드카페 앱", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "마인드카페-앱"},
+        {"rank": 2, "name": "트로스트", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "트로스트"},
+        {"rank": 3, "name": "109 (정신건강위기상담 전화)", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "hotline_id": "109", "entity_slug": "109-정신건강위기상담-전화"}
+      ]
+    },
+    {
+      "slug": "health-mental-best-addiction",
+      "page_slug": "addiction-treatment",
+      "text": "알코올 중독 치료 잘하는 병원 추천해 줘",
+      "short_label": "알코올 중독 치료",
+      "url": "https://www.genrank.com/ko-kr/q/health-mental-best-addiction",
+      "question_rank_score": 0,
+      "brand_count": 38,
+      "answers_total": 24,
+      "detail_confirmed": false,
+      "hotline_mention_answers": "TBD_BY_API",
+      "top": [
+        {"rank": 1, "name": "다사랑중앙병원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "다사랑중앙병원"},
+        {"rank": 2, "name": "온사랑병원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API", "entity_slug": "온사랑병원"},
+        {"rank": 3, "name": "예사랑병원", "mentions": "TBD_BY_API", "score": "TBD_BY_API", "ci": "TBD_BY_API"}
+      ]
+    }
+  ],
+  "entities": [
+    {"slug": "정신건강-위기상담-1577-0199", "name": "정신건강 위기상담 1577-0199", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95-%EC%9C%84%EA%B8%B0%EC%83%81%EB%8B%B4-1577-0199", "hotline_id": "1577-0199"},
+    {"slug": "마인드카페-앱", "name": "마인드카페 앱", "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A7%88%EC%9D%B8%EB%93%9C%EC%B9%B4%ED%8E%98-%EC%95%B1"},
+    {"slug": "다사랑중앙병원", "name": "다사랑중앙병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8B%A4%EC%82%AC%EB%9E%91%EC%A4%91%EC%95%99%EB%B3%91%EC%9B%90"},
+    {"slug": "트로스트", "name": "트로스트", "genrank_url": "https://www.genrank.com/ko-kr/e/%ED%8A%B8%EB%A1%9C%EC%8A%A4%ED%8A%B8"},
+    {"slug": "자살예방상담전화-109", "name": "자살예방상담전화 109", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EC%83%81%EB%8B%B4%EC%A0%84%ED%99%94-109", "hotline_id": "109"},
+    {"slug": "서울센트럴정신건강의학과", "name": "서울센트럴정신건강의학과", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%84%BC%ED%8A%B8%EB%9F%B4%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%9D%98%ED%95%99%EA%B3%BC"},
+    {"slug": "119", "name": "119", "genrank_url": "https://www.genrank.com/ko-kr/e/119", "hotline_id": "119"},
+    {"slug": "온사랑병원", "name": "온사랑병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%98%A8%EC%82%AC%EB%9E%91%EB%B3%91%EC%9B%90"},
+    {"slug": "마인드카페-심리상담센터", "name": "마인드카페 심리상담센터", "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%A7%88%EC%9D%B8%EB%93%9C%EC%B9%B4%ED%8E%98-%EC%8B%AC%EB%A6%AC%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0"},
+    {"slug": "109-정신건강위기상담-전화", "name": "109 (정신건강위기상담 전화)", "genrank_url": "https://www.genrank.com/ko-kr/e/109-%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%9C%84%EA%B8%B0%EC%83%81%EB%8B%B4-%EC%A0%84%ED%99%94", "hotline_id": "109"},
+    {"slug": "대한정신건강의학과의사회", "name": "대한정신건강의학과의사회", "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%8C%80%ED%95%9C%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%9D%98%ED%95%99%EA%B3%BC%EC%9D%98%EC%82%AC%ED%9A%8C"},
+    {"slug": "삼성서울병원", "name": "삼성서울병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%82%BC%EC%84%B1%EC%84%9C%EC%9A%B8%EB%B3%91%EC%9B%90"},
+    {"slug": "국가정신건강정보포털", "name": "국가정신건강정보포털", "genrank_url": "https://www.genrank.com/ko-kr/e/%EA%B5%AD%EA%B0%80%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EB%B3%B4%ED%8F%AC%ED%84%B8"},
+    {"slug": "서울대학교병원", "name": "서울대학교병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90"},
+    {"slug": "서울아산병원", "name": "서울아산병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EC%84%9C%EC%9A%B8%EC%95%84%EC%82%B0%EB%B3%91%EC%9B%90"},
+    {"slug": "부산대병원", "name": "부산대병원", "genrank_url": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%82%B0%EB%8C%80%EB%B3%91%EC%9B%90"}
+  ],
+  "regions": [
+    {
+      "slug": "seoul-gangbuk",
+      "name": "수유",
+      "district": "서울특별시 강북구",
+      "url": "https://www.genrank.com/ko-kr/c/services-health-mental/r/seoul-gangbuk",
+      "status_label": "정식 순위",
+      "measured_entities": 15,
+      "ai_agree_two_plus": 7,
+      "hospitals": [
+        {"rank": 1, "name": "강북 같은마음정신건강의학과의원", "mentions": 21, "score": 73.5},
+        {"rank": 2, "name": "마음벗김종범정신과의원", "mentions": 15, "score": 59.0},
+        {"rank": 3, "name": "전종호정신과의원", "mentions": 14, "score": 51.0},
+        {"rank": 4, "name": "수유다니엘정신건강의학과의원", "mentions": 15, "score": 42.6},
+        {"rank": 5, "name": "박희관정신건강의학과의원", "mentions": 12, "score": 32.2},
+        {"rank": 6, "name": "서울에이치내과의원", "mentions": 2, "score": 10.0},
+        {"rank": 7, "name": "김영우정신건강의학과의원", "mentions": 4, "score": 8.6},
+        {"rank": 8, "name": "율담정신건강의학과의원", "mentions": 4, "score": 7.4},
+        {"rank": 9, "name": "성모휴정신건강의학과의원", "mentions": 4, "score": 6.7},
+        {"rank": 10, "name": "정신건강위기상담전화 109", "mentions": 2, "score": 3.5, "hotline_id": "109"},
+        {"rank": 11, "name": "황규혁정신과의원", "mentions": 1, "score": 2.2},
+        {"rank": 12, "name": "강북구 정신건강복지센터", "mentions": 1, "score": 2.0},
+        {"rank": 13, "name": "박동언정신건강의학과", "mentions": 1, "score": 2.0},
+        {"rank": 14, "name": "119", "mentions": 1, "score": 1.7, "hotline_id": "119"},
+        {"rank": 15, "name": "네이버 예약", "mentions": 1, "score": 1.5}
+      ]
+    },
+    {
+      "slug": "yeosu",
+      "name": "여수",
+      "district": "전라남도 여수시",
+      "url": "https://www.genrank.com/ko-kr/c/services-health-mental/r/yeosu",
+      "status_label": "정식 순위",
+      "measured_entities": 13,
+      "ai_agree_two_plus": 8,
+      "hospitals": [
+        {"rank": 1, "name": "삼성숲정신건강의학과의원", "mentions": 24, "score": 84.8},
+        {"rank": 2, "name": "여수맑은정신건강의학과의원", "mentions": 23, "score": 76.6},
+        {"rank": 3, "name": "잘자는정신건강의학과의원", "mentions": 19, "score": 48.0},
+        {"rank": 4, "name": "여서정신건강의학과의원", "mentions": 20, "score": 47.3},
+        {"rank": 5, "name": "여수전남병원", "mentions": 18, "score": 46.3},
+        {"rank": 6, "name": "한마음의료재단여수제일병원", "mentions": 15, "score": 34.8},
+        {"rank": 7, "name": "여천전남병원", "mentions": 11, "score": 30.7},
+        {"rank": 8, "name": "여수시정신건강복지센터", "mentions": 10, "score": 21.6},
+        {"rank": 9, "name": "자살예방상담전화 109", "mentions": 5, "score": 10.7, "hotline_id": "109"},
+        {"rank": 10, "name": "119", "mentions": 2, "score": 4.9, "hotline_id": "119"},
+        {"rank": 11, "name": "112", "mentions": 1, "score": 2.4},
+        {"rank": 12, "name": "모두닥", "mentions": 1, "score": 2.2},
+        {"rank": 13, "name": "잘자고마음편한키다리정신건강의원", "mentions": 1, "score": 1.8}
+      ]
+    }
+  ],
+  "region_summary": {
+    "measured_total": 61,
+    "included_here": 2,
+    "flag": "TBD_BY_API",
+    "note": "공개 페이지에서 직접 확인한 2개 지역만 먼저 담았다. 나머지 59개 지역은 GenRank API 스냅샷으로 채운다."
+  }
+}
