@@ -114,7 +114,6 @@ for snippet in [
     "안전 메모 복사", "파일로 저장", "공유",
     "그래도 병원을 알아볼 때",
     'id="region-empty"',
-    "TBD_BY_API",
     "출처: GenRank.com",
     "2026-52주",
     "AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다",
@@ -132,6 +131,17 @@ for f in html_files:
     for snippet in ["출처:", "GenRank.com", "2026-52주", "AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다"]:
         check(snippet in t, f"{relname}: missing notice -> {snippet}")
 print("[5] first-screen elements and notices checked")
+
+# 5b. API 스냅샷 연결 확인 — TBD_BY_API 잔존 0 · snapshot_kind api_v2_snapshot
+snap = json.loads((ROOT / "data" / "snapshot.json").read_text(encoding="utf-8"))
+check(snap.get("snapshot_kind") == "api_v2_snapshot", "snapshot_kind is not api_v2_snapshot")
+check(not snap.get("pending_api"), "pending_api is not empty")
+check(len(snap.get("regions", [])) == snap.get("region_summary", {}).get("measured_total"),
+      "regions count != region_summary.measured_total")
+for f in html_files + [ROOT / "data" / "snapshot.json"]:
+    if "TBD_BY_API" in f.read_text(encoding="utf-8"):
+        fail(f"TBD_BY_API left in {f.relative_to(ROOT)}")
+print(f"[5b] API snapshot check done: questions {len(snap.get('questions', []))} · regions {len(snap.get('regions', []))} · TBD 0")
 
 # 8. app.js no network
 js = (PUB / "assets" / "app.js").read_text(encoding="utf-8")

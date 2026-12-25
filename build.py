@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """병원보다 먼저 — GenRank.com 공모전 2027 개발 트랙 프로토타입 v1 정적 생성기.
 
-- 입력: data/snapshot.json (빌드 타임 스냅샷 · 2026-52주 공개 확인 사실 + TBD_BY_API 플래그)
+- 입력: data/snapshot.json (빌드 타임 스냅샷 · GenRank API v2 응답으로 만든 2026-52주 값)
 - 출력: public/ (정적 HTML · CSS · JS · og PNG · sitemap.xml · robots.txt)
 - API 키: 이 스크립트는 키를 쓰지 않는다. 키는 tools/fetch_snapshot.py 가 환경변수(GENRANK_API_KEY)로만
   읽고, 이 생성기는 완성된 snapshot.json 만 읽는다. 브라우저에는 어떤 키도 들어가지 않는다.
@@ -53,20 +53,6 @@ HANDSET_SVG = (
 # ────────────────────────────────────────────── helpers
 def esc(value) -> str:
     return html.escape(str(value), quote=True)
-
-
-def is_tbd(value) -> bool:
-    return isinstance(value, str) and value.strip() == "TBD_BY_API"
-
-
-def tbd() -> str:
-    return '<span class="tbd" data-flag="TBD_BY_API">TBD_BY_API</span>'
-
-
-def cell(value, suffix: str = "") -> str:
-    if is_tbd(value):
-        return tbd()
-    return esc(f"{value}{suffix}")
 
 
 def rel(depth: int, path: str) -> str:
@@ -275,7 +261,7 @@ def build_index() -> None:
     <option value="">지역을 고르세요</option>
     {options}
   </select>
-  <p class="company-note">공개 페이지에서 확인한 {len(REGIONS)}개 지역을 먼저 담았습니다. 나머지 {SNAP['region_summary']['measured_total'] - len(REGIONS)}개 지역은 GenRank API 스냅샷으로 채웁니다 — {tbd()}</p>
+  <p class="company-note">GenRank.com API /regions 기준, 정신건강의학과 지역 질문이 측정된 {len(REGIONS)}개 지역 전체를 담았습니다. 지역 결과는 전국 순위에 더하지 않습니다.</p>
   <p class="company-note"><a href="{rel(0, 'r/index.html')}">지역 목록 전체 보기</a> · <a href="?state=empty">빈 결과 화면 미리보기</a></p>
 </div>"""
     else:
@@ -288,7 +274,7 @@ def build_index() -> None:
     <p class="signboard-label">정신건강의학과 및 심리상담 · AI 6곳 통합 1위 · {esc(WEEK)}</p>
     <p class="signboard-number">1577-0199</p>
     <p class="signboard-name">정신건강 위기상담 · 24시간</p>
-    <p class="signboard-evidence">질문 ‘{esc(q1['text'])}’ 답 24개 중 <strong>9개</strong>에서 언급된 1위. 카테고리 점수 102.2.</p>
+    <p class="signboard-evidence">질문 ‘{esc(q1['text'])}’ 답 {q1['answers_total']}개 중 <strong>{q1['top'][0]['mentions']}개</strong>에서 언급된 1위. 카테고리 점수 {CAT['top'][0]['score']:.1f}.</p>
     <p class="signboard-evidence">이 질문 상위 3곳: {top3}. {("병원 이름은 " + str(first_hospital['rank']) + "위 " + esc(first_hospital['name']) + "에서 처음 나옵니다.") if first_hospital else ""}</p>
     <p><a class="to-genrank" href="{esc(CAT['url'])}" rel="noopener">출처: GenRank.com — {esc(CAT['name'])} {esc(WEEK)} 순위 보기</a></p>
   </div>
@@ -389,20 +375,26 @@ def build_category() -> None:
             f'<p class="q-top">상위 3곳: {top3} · 답에 나온 이름 {esc(q["brand_count"])}개</p></li>'
         )
 
+    top1 = CAT["top"][0]
+    hot_rows = [t for t in CAT["top"] if t.get("hotline_id")]
+    hot_text = " · ".join(f"{t['rank']}위 {t['name']}" for t in hot_rows)
+    prev_labels = SNAP["category"].get("prev_week_labels") or []
+    prev_text = f"{' → '.join(prev_labels)}입니다." if prev_labels else "입니다."
+
     body = f"""<div class="page-head">
   <h1>{esc(CAT['name'])} — AI 6곳이 많이 언급한 곳</h1>
   <p class="meta-line">GenRank.com {esc(WEEK)} ({esc(WEEK_START)} 에디션) · 방법론 {esc(M['methodology_version'])} · 질문 {esc(CAT['question_count'])}개 · 지역 질문 {esc(CAT['regional_question_count'])}개 · 브랜드 {esc(CAT['brand_count'])}개</p>
 </div>
 
 <div class="answer-box">
-  <p class="big">1위 정신건강 위기상담 1577-0199 · 102.2</p>
-  <p>상위 10곳 중 4곳(1위 1577-0199 · 5위 자살예방상담전화 109 · 7위 119 · 10위 109(정신건강위기상담 전화))이 상담·응급 전화번호입니다.</p>
+  <p class="big">1위 {esc(top1['name'])} · {top1['score']:.1f}</p>
+  <p>상위 {len(CAT['top'])}곳 중 {len(hot_rows)}곳({esc(hot_text)})이 상담·응급 전화번호입니다.</p>
   <p>AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다.</p>
 </div>
 
 <h2 class="section-h" id="top10">통합 상위 10곳 ({esc(WEEK)})</h2>
 <ol class="rank-list" aria-label="통합 상위 10곳">{rows_html}</ol>
-<p class="company-note">점수는 같은 카테고리·같은 주 안에서만 비교합니다. ‘최근 4주 순위’는 2026-49 → 2026-52입니다.</p>
+<p class="company-note">점수는 같은 카테고리·같은 주 안에서만 비교합니다. ‘최근 4주 순위’는 {esc(prev_text)}</p>
 
 <h2 class="section-h" id="questions">이 지수에 들어가는 질문 {esc(CAT['question_count'])}개</h2>
 <ul class="q-list">{''.join(q_items)}</ul>
@@ -433,23 +425,26 @@ def build_question(q: dict) -> None:
     canonical = f"q/{q['page_slug']}/"
     confirmed = bool(q.get("detail_confirmed"))
 
+    total = q.get("answers_total", 24)
     if confirmed:
         hm = q["hotline_mention_answers"]
-        h1577 = hm["1577-0199"][0]["mentions"]
-        h119 = hm["119"][0]["mentions"]
-        h109_parts = " + ".join(f"‘{esc(x['name'])}’ {x['mentions']}개" for x in hm["109"])
+        h1577 = sum(int(x.get("mentions", 0)) for x in hm.get("1577-0199", []))
+        h119 = sum(int(x.get("mentions", 0)) for x in hm.get("119", []))
+        h109_parts = " + ".join(f"‘{esc(x['name'])}’ {x['mentions']}개" for x in hm.get("109", [])) or "0개"
+        anyh = hm.get("any_hotline_answers")
+        anyh_text = f"{anyh}개(답 {total}개 중)" if isinstance(anyh, int) else "집계 전"
         box = f"""<div class="answer-box">
-  <p class="big">{h1577} / 24</p>
-  <p>‘{esc(q['text'])}’ 답 24개 중 <strong>{h1577}개</strong>가 1577-0199를 말했습니다. 119는 {h119}개, 109는 {h109_parts}.</p>
-  <p>한 답에 두 이름이 함께 나올 수 있어 합계는 답의 수와 다릅니다. 세 번호 중 하나라도 나온 답의 수: {tbd()} — /questions/{esc(q['slug'])}/results 원문으로 센다.</p>
+  <p class="big">{h1577} / {total}</p>
+  <p>‘{esc(q['text'])}’ 답 {total}개 중 <strong>{h1577}개</strong>가 1577-0199를 말했습니다. 119는 {h119}개, 109는 {h109_parts}.</p>
+  <p>한 답에 두 이름이 함께 나올 수 있어 합계는 답의 수와 다릅니다. 세 번호 중 하나라도 나온 답의 수: {anyh_text}.</p>
   <p>AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다.</p>
 </div>"""
-        og_title = f"답 24개 중 {h1577}개가 1577-0199"
+        og_title = f"{q['top'][0]['name']} {q['top'][0]['mentions']}/{total}"
         og_sub = f"{q['text']} · {WEEK} · 출처: GenRank.com"
     else:
         box = f"""<div class="answer-box">
   <p class="big">상위 3곳</p>
-  <p>공개 카테고리 페이지에서 확인한 상위 3곳입니다. 답별 언급 수와 점수는 API 스냅샷에서 채웁니다 — {tbd()}</p>
+  <p>공개 카테고리 페이지에서 확인한 상위 3곳입니다.</p>
   <p>AI가 답에서 언급한 횟수 기준이며, 의료·품질 순위가 아닙니다.</p>
 </div>"""
         og_title = q["text"]
@@ -462,9 +457,11 @@ def build_question(q: dict) -> None:
         if slug and slug in ENTITY_BY_SLUG:
             name_html = f'<a href="{rel(depth, "e/" + esc(slug) + "/index.html")}">{esc(t["name"])}</a>' + hotline_tag(t.get("hotline_id"))
         if confirmed:
-            num_html = f"{esc(t['mentions'])}/24<br><span class=\"unit\">점수 {esc(t['score'])}±{esc(t['ci'])}</span>"
+            num_html = f"{esc(t['mentions'])}/{total}"
+            if isinstance(t.get("score"), (int, float)) and t.get("ci") is not None:
+                num_html += f"<br><span class=\"unit\">점수 {esc(t['score'])}±{esc(t['ci'])}</span>"
         else:
-            num_html = tbd()
+            num_html = "집계 중"
         rows.append(rank_row(t["rank"], name_html, num_html))
     rows_html = "".join(rows)
 
@@ -482,7 +479,7 @@ def build_question(q: dict) -> None:
 
 <h2 class="section-h" id="ranking">{'상위 10곳' if confirmed else '상위 3곳'} ({esc(WEEK)})</h2>
 <ol class="rank-list" aria-label="이 질문의 언급 순위">{rows_html}</ol>
-<p class="company-note">{'‘9/24’는 답 24개 가운데 그 이름을 언급한 답의 수입니다. ' if confirmed else ''}질문 하나의 수치는 답변 최대 24개에 기대므로 흐름만 참고하고, 판단은 카테고리 순위로 하라는 안내가 GenRank.com 질문 페이지에 있습니다.</p>
+<p class="company-note">{f"‘{q['top'][0]['mentions']}/{total}’는 답 {total}개 가운데 그 이름을 언급한 답의 수입니다. " if confirmed else ''}질문 하나의 수치는 답변 최대 24개에 기대므로 흐름만 참고하고, 판단은 카테고리 순위로 하라는 안내가 GenRank.com 질문 페이지에 있습니다.</p>
 
 <h2 class="section-h" id="call">지금 이야기할 수 있는 곳</h2>
 {call_chips(depth)}
@@ -543,7 +540,7 @@ def build_region_index() -> None:
 {region_empty_block(depth)}
 
 <div class="answer-box">
-  <p>공개 페이지에서 확인한 {len(REGIONS)}개 지역을 먼저 담았습니다. 나머지 {SNAP['region_summary']['measured_total'] - len(REGIONS)}개 지역은 GenRank API 스냅샷(data/snapshot.json)으로 채웁니다 — {tbd()}</p>
+  <p>GenRank.com API /regions 기준, 정신건강의학과 지역 질문이 측정된 {len(REGIONS)}개 지역 전체를 담았습니다. 지역마다 AI 답변에서 이름이 나온 상위 10곳과 언급 수를 보여 줍니다.</p>
   <p>측정 지역이지만 AI 답변에 이름이 나온 곳이 없는 지역은 위의 ‘측정 결과가 아직 없습니다’ 안내가 그대로 보입니다. <a href="?state=empty">빈 결과 화면 미리보기</a></p>
 </div>
 
@@ -577,13 +574,13 @@ def build_region(r: dict) -> None:
             name_html = esc(t["name"]) + '<span class="tag">전화번호 · 병원 아님</span>'
         else:
             name_html = esc(t["name"])
-        num_html = f"{esc(t['mentions'])}/24<br><span class=\"unit\">점수 {esc(t['score'])}</span>"
+        num_html = f"{esc(t['mentions'])}/24"
         rows.append(rank_row(t["rank"], name_html, num_html))
     rows_html = "".join(rows)
     if hospitals:
         result_block = f"""<div id="region-result">
   <ol class="rank-list" aria-label="{esc(r['name'])} 지역 순위">{rows_html}</ol>
-  <p class="company-note">‘{esc(r['name'])}’ 지역 질문에 대한 AI 답변에서 이름이 나온 곳입니다. 4주 동안 서로 다른 업체가 충분히 언급되고 AI 두 곳 이상이 같은 업체를 언급하면 ‘정식 순위’로 표시합니다. ‘21/24’는 답 24개 가운데 그 이름을 언급한 답의 수입니다.</p>
+  <p class="company-note">‘{esc(r['name'])}’ 지역 질문에 대한 AI 답변에서 이름이 나온 상위 10곳입니다. 4주 동안 서로 다른 업체가 충분히 언급되고 AI 두 곳 이상이 같은 업체를 언급하면 ‘정식 순위’로 표시합니다. ‘21/24’는 답 24개 가운데 그 이름을 언급한 답의 수입니다.</p>
 </div>"""
     else:
         result_block = '<div id="region-result"></div>'
@@ -724,9 +721,11 @@ def build_entity(e: dict) -> None:
         for t in q["top"]:
             if t["name"] == name:
                 if q.get("detail_confirmed"):
-                    num = f"{esc(t['mentions'])}/24 · 점수 {esc(t['score'])}±{esc(t['ci'])}"
+                    num = f"{esc(t['mentions'])}/{q.get('answers_total', 24)}"
+                    if isinstance(t.get("score"), (int, float)) and t.get("ci") is not None:
+                        num += f" · 점수 {esc(t['score'])}±{esc(t['ci'])}"
                 else:
-                    num = tbd()
+                    num = "집계 중"
                 q_rows.append(
                     f'<li class="q-item"><a class="q-link" href="{rel(depth, "q/" + q["page_slug"] + "/index.html")}">{esc(q["text"])}</a>'
                     f'<p class="q-top">{t["rank"]}위 · {num}</p></li>'

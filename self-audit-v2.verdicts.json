@@ -1,0 +1,400 @@
+{
+  "version": "v2-self-audit-2026-12-25-api",
+  "commit": "API v2 스냅샷 연결 · 61개 지역 · 140쪽 (2026-12-25)",
+  "judges": [
+    "Claude",
+    "GPT",
+    "Gemini",
+    "JEV",
+    "Drex",
+    "Liquid"
+  ],
+  "verdicts": {
+    "d1c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d1c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d1c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "d2c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d2c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d2c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d3c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d3c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d3c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "d4c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d4c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d4c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d5c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d5c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d5c3": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "d6c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d6c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d6c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d7c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d7c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d7c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d8c1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "d8c2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "d8c3": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "reasons": {
+    "d1c1": [
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital).",
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital).",
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital).",
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital).",
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital).",
+      "첫 화면이 병원 순위표가 아니라 위기 전화번호 3개 + 붙여넣기 검사기 + 지역 찾기로 구성. 금지 4종(점검표·대시보드·AI 비교·챗봇)에 해당하지 않음(public/index.html #call/#check/#hospital)."
+    ],
+    "d1c2": [
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소.",
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소.",
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소.",
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소.",
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소.",
+      "붙여넣은 글과 고른 지역(정신건강의학과 측정 61개 지역 전체)에 따라 결과가 달라짐(app.js scan(), r/<지역>/ 61쪽). v1의 “지역 2곳만” 지적 해소."
+    ],
+    "d1c3": [
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄.",
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄.",
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄.",
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄.",
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄.",
+      "‘AI 답에 위기 번호가 있었나’를 브라우저 안에서 검사하고 안전 메모로 저장·공유하는 흐름이 새로움. 한 심사위원은 공공 안내 성격이 강하다고 봄."
+    ],
+    "d2c1": [
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음.",
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음.",
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음.",
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음.",
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음.",
+      "GenRank 데이터 + tel: 전화 연결 + 브라우저 로컬 검사 + 공식 번호 안내 링크(129.go.kr·mentalhealth.go.kr·119.go.kr) + 지역 선택을 엮음."
+    ],
+    "d2c2": [
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계.",
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계.",
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계.",
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계.",
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계.",
+      "data/snapshot.json(snapshot_kind api_v2_snapshot)을 tools/fetch_snapshot.py가 GenRank API v2(/runs·/models·/categories·/questions·/regions) 응답으로 생성·교체(2026-12-25). TBD_BY_API 0건 · check_site.py가 snapshot_kind·TBD 0을 검사. 화면 핵심 수치(102.2·9/24·11/24·119 4/24·61개 지역) 전부 API 응답 집계."
+    ],
+    "d2c3": [
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기.",
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기.",
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기.",
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기.",
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기.",
+      "API로 새 파생 사실을 근거와 함께 보여 줌 — 첫 질문 ‘우울증 치료 잘하는 정신건강의학과’ 답 24개 중 세 위기 번호가 하나라도 나온 답 11개, 지역 질문 61곳 중 60곳(98.4%)에서 위기 번호 언급(목동 1곳 없음), 질문 8개의 상위 10곳 언급 수, 카테고리 4주 순위 추이. 전부 출처 링크·측정 주 표기."
+    ],
+    "d3c1": [
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시.",
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시.",
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시.",
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시.",
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시.",
+      "첫 화면 kicker에 ‘밤에, 우울하거나 불안해서 AI에게 정신건강의학과를 물어본 사람’으로 대상과 순간을 명시."
+    ],
+    "d3c2": [
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달.",
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달.",
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달.",
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달.",
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달.",
+      "h1 ‘AI 6곳이 꼽은 1위는 병원이 아니라 전화번호였습니다’와 72px 간판 숫자 1577-0199로 무엇을 하는 서비스인지 한 줄로 전달."
+    ],
+    "d3c3": [
+      "공개 배포 완료(https://ss08089787-netizen.github.io/before-hospital/) + 첫 화면 바로 동작(전화 3개·붙여넣기 검사). 주간 측정·갱신 스크립트 있음. 한 심사위원은 자동 주간 갱신이 아직 없어 보류.",
+      "공개 배포 완료(https://ss08089787-netizen.github.io/before-hospital/) + 첫 화면 바로 동작(전화 3개·붙여넣기 검사). 주간 측정·갱신 스크립트 있음. 한 심사위원은 자동 주간 갱신이 아직 없어 보류.",
+      "공개 배포 완료(https://ss08089787-netizen.github.io/before-hospital/) + 첫 화면 바로 동작(전화 3개·붙여넣기 검사). 주간 측정·갱신 스크립트 있음. 한 심사위원은 자동 주간 갱신이 아직 없어 보류.",
+      "공개 배포 완료(https://ss08089787-netizen.github.io/before-hospital/) + 첫 화면 바로 동작(전화 3개·붙여넣기 검사). 주간 측정·갱신 스크립트 있음. 한 심사위원은 자동 주간 갱신이 아직 없어 보류.",
+      "공개 배포 완료(https://ss08089787-netizen.github.io/before-hospital/) + 첫 화면 바로 동작(전화 3개·붙여넣기 검사). 주간 측정·갱신 스크립트 있음. 한 심사위원은 자동 주간 갱신이 아직 없어 보류.",
+      "자동 주간 갱신 스케줄이 아직 없어 보류."
+    ],
+    "d4c1": [
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소.",
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소.",
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소.",
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소.",
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소.",
+      "데모 핵심 결과가 실제 GenRank API v2 응답으로 만든 2026-52주 값(1위 1577-0199 102.2 · 답 24개 중 9개 · 119 4/24 · 61개 지역)으로 발견을 냄. v1에서 “API 실시간 응답 아님”으로 감점한 근거 해소."
+    ],
+    "d4c2": [
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐.",
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐.",
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐.",
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐.",
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐.",
+      "붙여넣은 글에 따라 검사 결과가 달라지고(app.js), 지역 선택에 따라 r/seoul-gangbuk·r/yeosu 결과가 달라짐."
+    ],
+    "d4c3": [
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐.",
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐.",
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐.",
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐.",
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐.",
+      "결과 옆에 tel: 109·1577-0199·119(96px 버튼), 안전 메모 복사·파일 저장·공유(Web Share) 버튼이 실제 동작. 지역 결과에서도 전화·GenRank 링크로 이어짐."
+    ],
+    "d5c1": [
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py).",
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py).",
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py).",
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py).",
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py).",
+      "밤 배경 #0a0e14 + 종이색 진료카드 + 초록 전화 버튼 하나. 그라데이션·이모지·카드 격자·유리 상자 없음(styles.css, check_site.py)."
+    ],
+    "d5c2": [
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회.",
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회.",
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회.",
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회.",
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회.",
+      "문구가 실제 수치·이름(1577-0199 102.2, 9/24, 수유·여수 병원명). ‘AI 기반·한눈에·인사이트·스마트한’ 0회."
+    ],
+    "d5c3": [
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류.",
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류.",
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류.",
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류.",
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류.",
+      "CSS 실측(본문 17px, 전화 버튼 96px·칩 64px, 숫자 72px, 대비 12.15:1↑)과 390·360px clamp 규칙은 있으나, 브라우저 미사용으로 실제 렌더 스크린샷 검증이 없어 두 심사위원 보류."
+    ],
+    "d6c1": [
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인.",
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인.",
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인.",
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인.",
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인.",
+      "공개 주소 배포 완료 — https://ss08089787-netizen.github.io/before-hospital/ , noindex·robots 차단 없음, 첫 HTML에 본문, sitemap 140 URL. 2026-12-25 HTTP 200 확인."
+    ],
+    "d6c2": [
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인.",
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인.",
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인.",
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인.",
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인.",
+      "140쪽 모두 고유 title·meta description·og:image(1200×630 PNG)·og:url·twitter 카드·canonical — 공개 주소 기준으로 생성·확인."
+    ],
+    "d6c3": [
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*).",
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*).",
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*).",
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*).",
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*).",
+      "카테고리 1 · 질문 8 · 이름(브랜드) 16 · 지역 2 · 번호 3 = 32개 주소로 따로 열림(public/q/*, c/*, e/*, r/*, call/*)."
+    ],
+    "d7c1": [
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치.",
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치.",
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치.",
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치.",
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치.",
+      "모든 데이터 블록 옆에 해당 GenRank 페이지(카테고리·질문·이름·지역) 링크. 첫 화면 상단·간판·표·푸터에 반복 배치."
+    ],
+    "d7c2": [
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기.",
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기.",
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기.",
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기.",
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기.",
+      "모든 페이지에 ‘2026-52주 (2026-12-20 에디션)’ 고정 표기."
+    ],
+    "d7c3": [
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)",
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)",
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)",
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)",
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)",
+      "data/snapshot.json에 저장 + tools/fetch_snapshot.py가 /runs로 최신 완료 주(2026-12-20)를 확인해 API 응답으로 실제 갱신(2026-12-25, TBD 0). 새 주가 완료되면 같은 명령으로 다시 읽어 갱신한다. (자동 스케줄은 아직 없음)"
+    ],
+    "d8c1": [
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'.",
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'.",
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'.",
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'.",
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'.",
+      "grep grk_ 0건(check_site.py). 키는 tools/fetch_snapshot.py가 환경변수 GENRANK_API_KEY로만 읽고 HTML·JS·JSON에 없음. CSP connect-src 'none'."
+    ],
+    "d8c2": [
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류.",
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류.",
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류.",
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류.",
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류.",
+      "빈 결과 UI(#region-empty)·오류·느린 응답·주간 측정 중 4상태 문구와 ?state= 미리보기 구현. 한 심사위원은 쿼리 미리보기라 실동작이 아니라며 보류."
+    ],
+    "d8c3": [
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록.",
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록.",
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록.",
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록.",
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록.",
+      "README에 무엇인지·실행 명령(build.py, check_site.py)·쓴 API 경로 표·심사 항목별 화면/코드 표·실측표·TBD 목록을 기록."
+    ]
+  }
+}
